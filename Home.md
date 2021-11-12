@@ -1,6 +1,8 @@
 Welcome to the Facenook wiki!
 
-# Facenook Proposal
+[Live Link Placeholder](https://github.com/jgerville/Facenook)
+
+# Facenook Design Documents
 
 + [MVP list](mvp-list)
 + [Database Schema](database-schema)
