@@ -23,6 +23,7 @@
       }
     },
     users: {
+    // the users fetched to the state are those who have posted or liked a post on this wall
       1: {
         id: 1,
         fname: "Noel",
