@@ -45,12 +45,13 @@
 
 ## `posts`
 
-| column         | data type | details                        |
-|----------------|-----------|--------------------------------|
+| column           | data type | details                        |
+|------------------|-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |
 | `wall_id`        | integer   | not null, indexed, foreign key |
 | `author_id`      | integer   | not null, indexed, foreign key |
 | `parent_post_id` | integer   | indexed, foreign key           |
+| `body`           | text      | not null                       |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
