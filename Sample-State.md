@@ -23,7 +23,11 @@
       }
     },
     users: {
-    // the users fetched to the state are those who have posted or liked a post on this wall
+    // the users fetched to the state are:
+    //   anyone who posted on this wall
+    //   anyone who liked a post on this wall
+    //   the current user
+    //   the user whose wall it is
       1: {
         id: 1,
         fname: "Noel",
