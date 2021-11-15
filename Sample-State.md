@@ -1,4 +1,4 @@
-### Viewing User 5's wall as User 1. only User 21 has posted on it:
+### Viewing User 5's wall as User 1. Only User 21 has posted on it:
 ```javascript
 {
   entities: {
