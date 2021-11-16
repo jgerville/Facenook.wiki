@@ -29,18 +29,20 @@
 
 ## `friendreqs`
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `sender_id`   | integer   | not null, indexed, foreign key |
-| `target_id`   | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `sender_id`  | integer   | not null, indexed, foreign key |
+| `target_id`  | integer   | not null, indexed, foreign key |
+| `accepted`   | boolean   | not null                       |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
 
 * `sender_id` and `target_id` both refer to the `users` table
 * index on `sender_id`
 * index on `target_id`
-* two users `a` and `b` are friends if and only if `a` has sent `b` a friendreq AND `b` has sent `a` a friendreq
+* `accepted`'s initial value is `false`
+* when the target of the request accepts it, the `accepted` column changes to `true`
 
 
 ## `posts`
