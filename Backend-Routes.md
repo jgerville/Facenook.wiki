@@ -49,4 +49,6 @@
 
 * `POST /api/friendreqs` - send a friend request
 
+* `PATCH /api/friendreqs` - accept a friend request
+
 * `DELETE /api/friendreqs/:id` - delete a friend request
