@@ -5,21 +5,21 @@
     posts: {
       92: {
         id: 92,
-        wall_id: 5,
-        author_id: 21,
-        parent_post_id: null/undefined,
+        wallId: 5,
+        authorId: 21,
+        parentPostId: null/undefined,
         body: "Happy belated birthday, son!"
-        created_at: 05/23/21,
-        updated_at: 05/23/21
+        createdAt: 05/23/21,
+        updatedAt: 05/23/21
       },
       83: {
         id: 83,
-        wall_id: 5,
-        author_id: 21,
-        parent_post_id: null/undefined,
+        wallId: 5,
+        authorId: 21,
+        parentPostId: null/undefined,
         body: "Don't forget to buy some milk!"
-        created_at: 05/12/21,
-        updated_at: 05/12/21
+        createdAt: 05/12/21,
+        updatedAt: 05/12/21
       }
     },
     users: {
@@ -40,7 +40,7 @@
         lname: "Reilly",
         birthday: "05/05/95",
         hometown: "New Orleans",
-        created_at: "12/03/18"
+        createdAt: "12/03/18"
       },
       21: {
         id: 21,
@@ -51,33 +51,33 @@
     likes: {
       12: {
         id: 12,
-        user_id: 21,
-        post_id: 92,
+        userId: 21,
+        postId: 92,
         type: 2
       }
       3: {
         id: 3,
-        user_id: 21,
-        post_id: 83,
+        userId: 21,
+        postId: 83,
         type: 0
       }
     },
     friendreqs: {
       91: {
         id: 91,
-        sender_id: 5,
-        target_id: 1
+        senderId: 5,
+        targetId: 1
       },
       103: {
         id: 103,
-        sender_id: 1,
-        target_id: 5
+        senderId: 1,
+        targetId: 5
       },
       73: {
         // because there isn't a matching friendreq yet, this friendreq is displayed to user 1
         id: 73,
-        sender_id: 21,
-        target_id: 1
+        senderId: 21,
+        targetId: 1
       }
     }
   },
