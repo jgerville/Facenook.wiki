@@ -27,7 +27,7 @@
 
   > (if on a user's page, filtered by only posts with wall_id === the user's id)
 
-* `GET /api/posts/:id` - returns the singular post, AND posts with parent_id === the post's id
+* `SHOW /api/posts/:id` - returns the singular post, AND posts with parent_id === the post's id
 
 * `POST /api/posts` - creates a post
 
