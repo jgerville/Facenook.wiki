@@ -90,7 +90,7 @@
 }
 ```
 
-### Viewing the newsfeed as User 1. :
+### Viewing the newsfeed as User 1 :
 ```javascript
 {
   entities: {
