@@ -15,7 +15,7 @@ Facenook, a Facebook clone, is a social media application that allows users to s
 * When creating an account, users can enter various profile information
 * Users can update this profile data at any time
 * Users can read their own and (once friending is a feature) their friends' profile data by visiting their show page (wall)
-* Users can delete most data from their profile is desired
+* Users can delete most data from their profile if desired
 
 ### 4. Friending (11/22/21)
 
