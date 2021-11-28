@@ -34,14 +34,14 @@
 | `id`         | integer   | not null, primary key          |
 | `sender_id`  | integer   | not null, indexed, foreign key |
 | `target_id`  | integer   | not null, indexed, foreign key |
-| `accepted`   | boolean   | not null                       |
+| `type`   | string   | not null                       |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
 * `sender_id` and `target_id` both refer to the `users` table
 * index on `sender_id`
 * index on `target_id`
-* `accepted`'s initial value is `false`
+* `accepted`'s value could be: 'pending', 'accepted', or even 'blocked' if enough time to implement blocking
 * when the target of the request accepts it, the `accepted` column changes to `true`
 
 
