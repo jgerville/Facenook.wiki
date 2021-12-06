@@ -1,6 +1,6 @@
 Welcome to the Facenook wiki!
 
-[Live Link Placeholder](https://github.com/jgerville/Facenook)
+[Live Link Placeholder](https://face-nook.herokuapp.com/)
 
 # Facenook Design Documents
 
